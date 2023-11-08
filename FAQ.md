@@ -12,3 +12,7 @@ Check the Start Codes in your Slicer.
 Each GCode must be written in a single Line.
 
 Please note, that only Cura <= 5.2 is working correctly at the moment!
+
+## I have Problems with the Extruder Change and using Cura >= 5.3
+
+Cura >=5.3 is currently not supported, but we are working on it.
