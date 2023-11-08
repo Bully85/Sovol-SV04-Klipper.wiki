@@ -9,4 +9,4 @@ This repository contains all the necessary configuration files for the SV04 to w
 
 # Spenden/Donations
 
-[![Donate with PayPal](https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png)](https://www.paypal.com/donate/?hosted_button_id=L85ULXXQKALP6)![SV04 Klipper](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/sv04klipper.png)
+[![Donate with PayPal](https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png)](https://www.paypal.com/donate/?hosted_button_id=L85ULXXQKALP6)
