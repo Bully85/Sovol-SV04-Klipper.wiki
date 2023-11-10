@@ -1,4 +1,4 @@
-# Further steps to do
+# Weitere Schritte nach der Installation
 
 
 Nach der erfolgreichen Installation und dem Flashen Eures Druckers, sind weitere, Klipper spezifische Schritte, zu erledigen.
