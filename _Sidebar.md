@@ -18,8 +18,10 @@
 * [Installation mit vorkonfiguriertem OS Image][ExistOS]
 * [Installation auf einem bestehendem OS][BestehendesOS]
 * [Installation auf einem neuen OS][NeuesOS]
+* [Konfiguration nach der Installation][Konfiguration]
 
 [einleitung]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Start
 [ExistOs]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-mit-vorkonfiguriertem-OS-Image
 [BestehendesOS]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-auf-einem-bestehendem-OS
 [NeuesOS]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-auf-einem-neuen-OS
+[Konfiguration]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Konfiguration-nach-der-Installation
