@@ -14,6 +14,8 @@ These tasks are mainly:
 
 The most parts of the above are documented at the [Klipper Homepage](https://www.klipper3d.org/)
 
+If you experience issues with the Z-Tilt Function, than you have the wrong machine settings in your _printer.cfg_. In this case you have to change the Settings from the STM`32 to GD32 or Vice versa. This is because the printer is shipped with different chips, which need different configurations.
+
 ## Don't forget to edit the Startcodes of your Slicer!
 
 Furthermore **you have to edit the Start Codes for your Slicer**. Please have a look at **Cura Profile** or **Prusasclicer Profile**
