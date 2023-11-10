@@ -1,34 +1,36 @@
 # FAQ Sovol-SV04- Klipper
 
-## Z-Offset is not working. I get an error.
+## Z-Offset funktioniert nicht. Ich bekomme eine Fehlermeldung.
 
-You have the wrong machine settings in your printer.cfg.
-The SV04 is shipped with differnet boards. The STM32 or the GD32.
-If you get an error when initiating a Z-Offset, choose the other chip variant in printer.cfg
+Du hast die falschen Maschinen-Einstellungen in deiner _printer.cfg_.
 
-## COPY, DUAL or MIRROR Mode won't working correctly.
+Der SV04 wird mit verschiedenen Chips ausgeliefert. Dem STM32 oder dem GD32.
 
-Check the Start Codes in your Slicer.
-Each GCode must be written in a single Line.
+Bekommst Du die Fehlermeldung, wähle die andere Chip-Variante in deiner printer.cfg
 
-Please note, that only Cura <= 5.2 is working correctly at the moment!
+## COPY, DUAL oder MIRROR Mode funktionieren nicht korrekt
 
-## I get an "INVALID MESSAGE" in Mainsail
+Prüfe den Startcode in deiner Slicer-Software
+Jeder GCode Befehl muss in einer separaten Zeile stehen.
 
-To fix the invalid message in Mainsail, SSH into Klipper and execute the following command:
+Bitte beachte, dass derzeit nur Cura <= 5.2 korrekt funktioniert.
+
+## Ich bekomme "INVALID MESSAGE" im Mainsail
+
+Um die _Invalid Message_ in Mainsail zu beheben, bitte mit SSH in der Klipper-Instanz anmelden und folgenden Befehl absetzen
 
 ```sh 
 sudo nano ~/printer_data/systemd/moonraker.env
 ```
 ![moonraker.env1](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/moonraker.env1.JPG)
 
-Append "-g"  to the end of the "MOONRAKER_ARGS" Line: 
+Hänge "-g"  am Ende der "MOONRAKER_ARGS" Zeile an:
 ![moonraker.env2](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/moonraker.env2.JPG)
 
-Quit and save, then reboot. 
+Verlassen mit Speichern und dann Reboot.
 
-In Mainsail, click on 'invalid' and perform a soft repair. Your setup should now be ready!
+Im Mainsail, klicke auf 'invalid' und führe einen Soft-Repair durch. Deine Installation sollte nun korrekt funktionieren.
 
-## I have Problems with the Extruder Change and using Cura >= 5.3
+## Ich habe Probleme beim wechseln des Extruders und benutze Cura >= 5.3
 
-Cura >=5.3 is currently not supported, but we are working on it.
+Cura >=5.3 ist derzeit nicht unterstützt. Wir arbeiten daran.
