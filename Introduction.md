@@ -37,6 +37,10 @@ This repository contains all the necessary configuration files for the SV04 to w
 - SD Card to flash the SV04 (max 8GB, formatted in Fat32 4096)
 
 
+## Work in progress
+
+At the moment Cura >= 5.3 is not supported. We are working on it.
+
 ## New Discord Channel
 
 Click here for the Discord https://discord.gg/8Svd9usX
