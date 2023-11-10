@@ -12,3 +12,8 @@
 [NewOS]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-on-a-new-OS
 [FurtherSteps]:https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Configuration-after-Installation
 [faq]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/FAQ
+
+# Wiki (Deutsch)
+*[Einleitung][einleitung]
+
+[einleitung]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Start
