@@ -5,7 +5,7 @@ These are the specific Klipper config for your printer.
 These tasks are mainly:
 
 - Calibrate PID Settings for both extruders and the heat bed.
-- Configure E-Steps for your Extruders
+- Configure E-Steps of your Steppers
 - Calibrate your Probe
 - Calibrate your Resonance Compensation values
 - Calibrate Pressure Advance
