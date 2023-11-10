@@ -1,7 +1,7 @@
 # Further steps to do
 
-After you have successfully flashed your printer and have your Pi running, you have further steps to do.
-These are the specific Klipper config for your printer.
+After you have successfully flashed your printer and have your Klipper Instance running, you have further steps to do.
+You have to customize the specific Klipper config / settings for your printer.
 These tasks are mainly:
 
 - Calibrate PID Settings for both extruders and the heat bed.
@@ -13,6 +13,8 @@ These tasks are mainly:
 - ...
 
 The most parts of the above are documented at the [Klipper Homepage](https://www.klipper3d.org/)
+
+Most of the configuration can be done in the _printer.cfg_ file. There are further comments in it.
 
 ## Check correct settings for the Z-Tilt function.
 
