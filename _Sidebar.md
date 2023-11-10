@@ -1,4 +1,4 @@
-# Topics English
+# Wiki (English)
 * [Home][home]
 * [Installation via Pre-made OS Image][PreMadeOs]
 * [Installation on an Existing OS][ExistingOS]
