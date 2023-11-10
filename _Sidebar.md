@@ -14,6 +14,6 @@
 [faq]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/FAQ
 
 # Wiki (Deutsch)
-*[Einleitung][einleitung]
+[Einleitung][einleitung]
 
 [einleitung]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Start
