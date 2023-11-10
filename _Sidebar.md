@@ -16,6 +16,8 @@
 # Wiki (Deutsch)
 * [Einleitung][einleitung]
 * [Installation mit vorkonfiguriertem OS Image][ExistOS]
+* [Installation auf einem bestehendem OS][NeuesOS]
 
 [einleitung]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Start
 [ExistOs]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-mit-vorkonfiguriertem-OS-Image
+[NeuesOS]: https://github.com/Bully85/Sovol-SV04-Klipper/wiki/Installation-auf-einem-bestehendem-OS
