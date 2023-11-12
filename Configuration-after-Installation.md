@@ -8,7 +8,7 @@ These tasks are mainly:
 - Configure E-Steps of your Steppers
 - Calibrate your Probe
 - Calibrate your Resonance Compensation values
-- Calibrate Pressure Advance
+- Calibrate Pressure Advance and Flow
 - Calibrate the offsets of your extruders
 - ...
 
