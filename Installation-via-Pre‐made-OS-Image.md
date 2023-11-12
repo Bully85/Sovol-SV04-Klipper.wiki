@@ -29,7 +29,7 @@ For operating the Printers original Display, it is necessary to update the Displ
 You must unmount the display from the printer for that task.
 
 - Prepare a microSD-Card. Format the Card with **FAT32** for file system and **4096 bytes Sector size**. These parameters are very important. Otherwise, the flashing process may fail!
-- Load the code via the green-button "Code" as a ZIP-File from the [Bully85/DGUS-SV04 repository](https://github.com/Bully85/DGUS-SV04/tree/master)] to your workstation / PC
+- Load the code via the green-button "Code" as a ZIP-File from the [Bully85/DGUS-SV04 repository](https://github.com/Bully85/DGUS-SV04/tree/master) to your workstation / PC
 - Extract the folder **DWIN_SET** out of the **\DGUS-SV04-master\project** folder from the Zip-File to your prepared microSD-Card. **DWIN_SET** must be in the root of the SD-Card Filesystem!
 - Unmount the card safely and unplug it.
 - Turn you printer off and remove all wires (USB and Power).
