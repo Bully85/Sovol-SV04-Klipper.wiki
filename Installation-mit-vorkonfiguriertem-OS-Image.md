@@ -7,10 +7,10 @@ Hier findet ihr eine gute Anleitung dazu [Pi Imager Guide](https://raspberrytips
 ## Download der Konfigurationsdaten
 Ladet bitte die Dateien (Source code (zip)) oder (Source code (tar.gz)) aus dem aktuellen Repository über die **Latest Release** Funktion rechts herunter.
 
-![Download 1](docs/img/download1.png)
+![Download 1](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/download1.png)
 
 
-![Download 2](docs/img/download2.png)
+![Download 2](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/download2.png)
 
 Extrahiert die Archivdatei dann auf Eurer Workstation / PC.
 
