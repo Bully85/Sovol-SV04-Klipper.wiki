@@ -9,10 +9,10 @@ Here you will find a good [Pi Imager Guide](https://raspberrytips.com/raspberry-
 ## Download the files
 Download the newest Files (Source code (zip)) or (Source code (tar.gz)) from the Repository via the  **Latest Release** Function at the right
 
-![Download 1](docs/img/download1.png)
+![Download 1](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/download1.png)
 
 
-![Download 2](docs/img/download2.png)
+![Download 2](https://github.com/Bully85/Sovol-SV04-Klipper/blob/main/docs/img/download2.png)
 
 ## Flashing the firmware
 
