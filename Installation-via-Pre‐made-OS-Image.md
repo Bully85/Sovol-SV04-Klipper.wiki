@@ -39,7 +39,7 @@ You must unmount the display from the printer for that task.
 - After a few seconds, the flashing process will start. The screen turns blue. **Do NOT CUT the power** to your printer at this stage.
 - The flashing process shows an **END MESSAGE** at the top of the display and a summary of what was flashed, when it is finished.
 - At this stage it is safe to turn your printer off. **REMOVE THE MICROSD-Card** from the display and reassemble it. 
-- A nice instruction video of Flashing the SV04 firmware can be found at [youtube](https://www.youtube.com/watch?v=R-G8LymhiGI&t=2s). (Don't use the files shown in the video. Look only for the shown instructions.) 
+- A nice instruction video of Flashing the SV04 firmware can be found at [Youtube](https://www.youtube.com/watch?v=R-G8LymhiGI&t=2s). (Don't use the files shown in the video. Look only for the shown instructions.) 
 
 After you are finished with the updates, reassemble the display and continue with transferring the Config-Files.
 
