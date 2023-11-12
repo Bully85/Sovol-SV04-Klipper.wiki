@@ -10,7 +10,7 @@ Hauptsächlich sind dies:
 - Kalibrieren der E-Steps der Stepper Motoren
 - Kalibrieren des Touch Sensors
 - Ermitteln und einstellen der Resonanzwerte
-- "Pressure Advance" Werte ermitteln und einstellen
+- "Pressure Advance" und Flow Werte ermitteln und einstellen
 - Einstellen der X, Y und Z- Offsets der Extruder
 - ...
 
