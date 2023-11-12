@@ -30,7 +30,7 @@ Als erstes wird der Drucker mit der "firmware.bin" aus dem Verzeichnis "Firmware
 Damit das Display mit Klipper funktioniert, muss auch das Display geflashed werden. Dazu muss das Display vom Drucker demontiert werden.
 
 - Bereitet eine microSD Karte vor. Formatiert die Karte mit dem **FAT32 Filesystem** und einer Sektor Größe von **4096 bytes**. Diese Parameter sind wichtig. Ansonsten kann der Flash-Prozess fehlschlagen.
-- Ladet den Display Code über den grünen Knopf "Code" als "Download as ZIP-File" von [Bully85/DGUS-SV04 repository(https://github.com/Bully85/DGUS-SV04/tree/master)] auf Eurenen PC / Workstation.
+- Ladet den Display Code über den grünen Knopf "Code" als "Download as ZIP-File" von [Bully85/DGUS-SV04 repository](https://github.com/Bully85/DGUS-SV04/tree/master) auf Eurenen PC / Workstation.
 - Extrahiert den Ordner **DWIN_SET** aus dem Ordner **\DGUS-SV04-master\project** der Zip-Datei auf die vorher vorbereitete microSD-Karte. **DWIN_SET** muss sich dabei auf der obersten Ebene des Dateisystems der Karte befinden und alle Dateien beinhalten.
 - Werft die Karte sicher aus und entnehmt sie dem Karenleser.
 - Schaltet nun den Drucker aus und entfernt ALLLE Kabel. Also Strom und auch das USB-Kabel zum MiniPC/Raspi.
