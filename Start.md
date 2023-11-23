@@ -39,7 +39,7 @@ Momentan wird Cura >= 5.3 nicht unterstützt! Wir arbeiten aber dran...
 
 ## Neuer Discord Kanal
 
-Hier geht es zu unserem Discord Server: https://discord.gg/8Svd9usX
+Hier geht es zu unserem Discord Server: https://discord.gg/22VQXyuq
 
 # Spenden/Donations
 
